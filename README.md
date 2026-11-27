@@ -22,14 +22,25 @@
 
 ## 🚀 Tools & Technologies I Use
 
+### Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+### Web Development
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat&logo=fastapi&logoColor=white)
+
+### Databases & Data Formats
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=flat&logo=json&logoColor=white)
+
+### Development Tools
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
@@ -39,6 +50,7 @@
 
 ```python
 class SalmaYasser:
+
     def __init__(self):
         self.name = "Salma Yasser"
         self.role = "Python & Full-Stack Web Developer"
@@ -48,23 +60,39 @@ class SalmaYasser:
             "C",
             "JavaScript",
             "HTML",
-            "CSS"
+            "CSS",
+            "SQL"
         ]
 
-        self.backend = ["Flask"]
-        self.databases = ["SQLite", "SQL"]
-        self.tools = ["Git", "GitHub", "VS Code"]
+        self.backend = [
+            "Flask",
+            "REST APIs"
+        ]
 
-        self.currently_learning = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Cybersecurity",
-            "JavaScript",
-            "Python"
+        self.databases = [
+            "SQLite",
+            "PostgreSQL"
+        ]
+
+        self.data_formats = [
+            "JSON"
+        ]
+
+        self.tools = [
+            "Git",
+            "GitHub",
+            "VS Code",
+            "Postman"
+        ]
+
+        self.interests = [
+            "AI & Machine Learning",
+            "Cybersecurity"
         ]
 
     def say_hi(self):
         print("Thanks for visiting my GitHub profile!")
+
 
 me = SalmaYasser()
 me.say_hi()
@@ -73,26 +101,31 @@ me.say_hi()
 ## 🌟 Featured Projects
 
 ### ☕ LORA Café
+
 A modern café management and online ordering system.
 
 - Online ordering and shopping cart.
 - Customer accounts and profiles.
 - Order tracking and booking system.
 - Admin dashboard and management features.
+- Database integration.
 
 🔗 [View Repository](https://github.com/sal0mmyy7708-dev/lora-cafe)
 
 ### 💰 My Expense Tracker
+
 A Python application for managing personal expenses.
 
 - Expense management.
 - Categories and budgets.
 - Search and filtering.
 - Reports and charts.
+- Data visualization.
 
 🔗 [View Repository](https://github.com/sal0mmyy7708-dev/my-expense-tracker)
 
 ### 🎓 Harvard CS50
+
 Working on programming challenges and projects as part of Harvard's CS50 course.
 
 🔗 [Explore My GitHub Repositories](https://github.com/sal0mmyy7708-dev?tab=repositories)
@@ -102,7 +135,9 @@ Working on programming challenges and projects as part of Harvard's CS50 course.
 - Python & Advanced Programming
 - C Programming
 - JavaScript
-- Flask & SQL
+- SQL & PostgreSQL
+- Flask & REST APIs
+- Postman & API Testing
 - Artificial Intelligence & Machine Learning
 - Cybersecurity
 
@@ -110,8 +145,11 @@ Working on programming challenges and projects as part of Harvard's CS50 course.
 
 - 🔭 I'm currently building web applications and software projects.
 - 🌱 I'm continuously improving my programming skills.
-- 🧠 I'm interested in Artificial Intelligence and Machine Learning.
-- 🔐 I'm exploring Cybersecurity.
+- 🐍 I enjoy developing applications using Python.
+- 🌐 Interested in Full-Stack Web Development.
+- 🗄️ Exploring databases and API development.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🔐 Exploring Cybersecurity.
 - 💡 I enjoy solving problems and turning ideas into projects.
 - 🎯 My goal is to become a professional software developer.
 
