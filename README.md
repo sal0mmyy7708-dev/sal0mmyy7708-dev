@@ -1,6 +1,6 @@
 <div align="center" width="100">
 
-<img src="https://github.com/sal0mmyy7708-dev/sal0mmyy7708-dev/blob/main/images/salma-yasser-banner.png?raw=true" alt="I'm Salma Yasser" width="60%"/> <br>
+
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
 
 # Hi, I'm Salma Yasser 👩‍💻
