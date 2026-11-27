@@ -1,6 +1,7 @@
+
 <div align="center" width="100">
 
-
+<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br>
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
 
 # Hi, I'm Salma Yasser 👩‍💻
@@ -95,3 +96,124 @@ class SalmaYasser:
 
 me = SalmaYasser()
 me.say_hi()
+```
+
+## 🌟 Featured Projects
+
+### ☕ LORA Café
+
+A modern café management and online ordering system.
+
+- Online ordering and shopping cart.
+- Customer accounts and profiles.
+- Order tracking and booking system.
+- Admin dashboard and management features.
+- Database integration.
+
+🔗 [View Repository](https://github.com/sal0mmyy7708-dev/lora-cafe)
+
+### 💰 My Expense Tracker
+
+A Python application for managing personal expenses.
+
+- Expense management.
+- Categories and budgets.
+- Search and filtering.
+- Reports and charts.
+- Data visualization.
+
+🔗 [View Repository](https://github.com/sal0mmyy7708-dev/my-expense-tracker)
+
+### 🎓 Harvard CS50
+
+Working on programming challenges and projects as part of Harvard's CS50 course.
+
+🔗 [Explore My GitHub Repositories](https://github.com/sal0mmyy7708-dev?tab=repositories)
+
+## 🌱 Currently Learning
+
+- Python & Advanced Programming
+- C Programming
+- JavaScript
+- SQL & PostgreSQL
+- Flask & REST APIs
+- Postman & API Testing
+- Artificial Intelligence & Machine Learning
+- Cybersecurity
+
+## 👩‍💻 A Little More About Me
+
+- 🔭 I'm currently building web applications and software projects.
+- 🌱 I'm continuously improving my programming skills.
+- 🐍 I enjoy developing applications using Python.
+- 🌐 Interested in Full-Stack Web Development.
+- 🗄️ Exploring databases and API development.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🔐 Exploring Cybersecurity.
+- 💡 I enjoy solving problems and turning ideas into projects.
+- 🎯 My goal is to become a professional software developer.
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<a href="https://github.com/sal0mmyy7708-dev">
+
+<img src="https://github-readme-stats.vercel.app/api?username=sal0mmyy7708-dev&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sal0mmyy7708-dev&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
+
+</a>
+
+<br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sal0mmyy7708-dev&theme=tokyonight&hide_border=true" width="80%"/>
+
+</div>
+
+<details>
+<summary>✨ More GitHub Stats</summary>
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sal0mmyy7708-dev&theme=tokyonight" width="100%"/>
+
+</div>
+
+</details>
+
+<hr>
+
+## ⚡ Code Cycle
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png" width="10%" alt="Debugging"/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png" width="10%" alt="It works!"/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" width="10%" alt="Unexpected result!"/>
+
+<br>
+
+### Code • Debug • Learn • Repeat
+
+</div>
+
+<hr>
+
+<div align="center">
+
+### Thanks for visiting my profile! 💜
+
+*Keep learning, keep building, and never stop exploring.*
+
+<a href="https://github.com/sal0mmyy7708-dev">
+<img src="https://img.shields.io/badge/Follow_My_Journey-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
